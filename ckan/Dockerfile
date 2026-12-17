@@ -1,4 +1,6 @@
-FROM ckan/ckan-base:2.11.7
+FROM ckan/ckan-base:2.11.8
+LABEL base.image.name="ckan/ckan-base" \
+      base.image.version="${CKAN_REF}"
 USER root
 
 # Install any extensions needed by your CKAN instance
